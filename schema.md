@@ -32,16 +32,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-
-* `user_id` references to `users`
-
-## `list-item`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| movie_id    | integer   | not null, foreign key |
-| list_id     | integer   | not null, foreign key |
+| user_id    | integer   | not null, foreign key |
+| movie_id     | integer   | not null, foreign key |
 
 * `movie_id` references to `movies`
 * `list_id` references to `list`
