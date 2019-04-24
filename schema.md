@@ -9,7 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* 
+* `email` indexed on 
+
 
 ## `profiles`
 | column name | data type | details               |
@@ -19,21 +20,23 @@
 | user_id     | integer   | not null, foreign key |
 
 * `user_id` references to `users`
+
 ## `movies`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
+| title       | string    | not null, indexed     |
 | user_id     | integer   | not null, foreign key |
 
 * `user_id` references to `users`
+* `title` index on 
 
 ## `list`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id    | integer   | not null, foreign key |
-| movie_id     | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| movie_id    | integer   | not null, foreign key |
 
 * `movie_id` references to `movies`
 * `list_id` references to `list`
