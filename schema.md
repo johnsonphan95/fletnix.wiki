@@ -18,7 +18,7 @@
 | username    | string    | not null, unique      |
 | user_id     | integer   | not null, foreign key |
 
-* user_id refers to users
+* `user_id` references to `users`
 ## `movies`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -26,7 +26,7 @@
 | title       | string    | not null              |
 | user_id     | integer   | not null, foreign key |
 
-* user_id refers to users
+* `user_id` references to `users`
 
 ## `list`
 | column name | data type | details               |
@@ -34,7 +34,7 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 
-* user_id refers to users
+* `user_id` references to `users`
 
 ## `list-item`
 | column name | data type | details               |
@@ -43,5 +43,5 @@
 | movie_id    | integer   | not null, foreign key |
 | list_id     | integer   | not null, foreign key |
 
-* movie_id refers to movies
-* list_id refers to list
+* `movie_id` refereneces to `movies`
+* `list_id` references to `list`
