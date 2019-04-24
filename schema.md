@@ -1,6 +1,6 @@
 ## `users`
 
-| column name     | data type | details               |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
@@ -28,7 +28,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
-| user_id     | integer   | not null, foreign key |
+| description | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -41,9 +41,11 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
+| list_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* `user_id` references to `users`
+* `profile_id` references to `profiles`
 * `movie_id` references to `movies`
-* `list_id` references to `list`
