@@ -43,5 +43,5 @@
 | movie_id    | integer   | not null, foreign key |
 | list_id     | integer   | not null, foreign key |
 
-* `movie_id` refereneces to `movies`
+* `movie_id` references to `movies`
 * `list_id` references to `list`
