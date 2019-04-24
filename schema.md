@@ -18,6 +18,8 @@
 | id          | integer   | not null, primary key |
 | username    | string    | not null, unique      |
 | user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `user_id` references to `users`
 
@@ -27,6 +29,9 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
 | user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
 
 * `user_id` references to `users`
 * `title` index on 
@@ -37,6 +42,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | movie_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `movie_id` references to `movies`
 * `list_id` references to `list`
