@@ -9,6 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* 
+
 ## `profiles`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -16,20 +18,30 @@
 | username    | string    | not null, unique      |
 | user_id     | integer   | not null, foreign key |
 
+* user_id refers to users
 ## `movies`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | user_id     | integer   | not null, foreign key |
+
+* user_id refers to users
+
 ## `list`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
+
+* user_id refers to users
+
 ## `list-item`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | movie_id    | integer   | not null, foreign key |
 | list_id     | integer   | not null, foreign key |
+
+* movie_id refers to movies
+* list_id refers to list
