@@ -46,7 +46,7 @@
 * `profile_id` references to `profiles`
 * `content_id` references to `content`
 
-## `list-items`
+## `list_items`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
