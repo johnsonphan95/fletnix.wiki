@@ -1,6 +1,6 @@
 ```js
 {
-    entities:  {
+    entities: {
         users: {
             1: {
                 id: 1, 
@@ -29,7 +29,7 @@
                 username: 'Full Moon'
             }
         }
-        movies: {
+        content: {
             1: {
                 id: 1, 
                 title: 'Pineapple Express', 
@@ -56,20 +56,21 @@
                 id: 1, 
                 user_id: 7, 
                 profile_id: 34, 
-                movie_id: 881, 
+                content_id: 881, 
             }, 
             19: {
                 id: 19, 
                 user_id: 89, 
                 profile_id: 231, 
-                movie_id: 355, 
+                content_id: 355, 
             }, 
             620: {
                 id: 620, 
                 user_id: 153, 
                 profile_id: 438, 
-                movie_id: 776, 
+                content_id: 776, 
             }
         }
+
     }
 }
