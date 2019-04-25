@@ -54,3 +54,11 @@
 | content_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## `genres`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| type        | string    | not null, indexed  |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
