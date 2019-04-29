@@ -55,13 +55,4 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `profiles` (Bonus - implement later)
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, indexed, primary key |
-| username    | string    | not null, unique      |
-| user_id     | integer   | not null, unique, indexed, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
 
-* `user_id` references to `users`
