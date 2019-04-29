@@ -1,22 +1,22 @@
 # MVP List
-## * Hosting on Heroku
+## Hosting on Heroku
 * 
-## * User Auth
+## User Auth
 * 2 days
 * Sign Up, Login, Logout
 * Demo
-## * Genres
+## Genres
 * 2 days
 * Movies listed by genre
-## * Display Videos
+## Display Videos
 * 2 days
 * Make videos watchable
-## * Search
+## Search
 * 2 days
 * Search by title, genre
-## * MyList (CRUD)
+## MyList (CRUD)
 * Users have a list of movies
 * List can add or remove movies
-## * Production Read Me
+## Production Read Me
 
 
