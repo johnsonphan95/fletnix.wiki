@@ -1,9 +1,10 @@
 Welcome to the fletnix wiki!
 
 *  [MVP List](https://github.com/johnsonphan95/fletnix/wiki/MVP-List)
-*  [Sample State](https://github.com/johnsonphan95/fletnix/wiki/Sample-State)
 *  [Schema](https://github.com/johnsonphan95/fletnix/wiki/schema)
-*  [Backend Routes](https://github.com/johnsonphan95/fletnix/wiki/Backend-Routes)
+*  [Sample State](https://github.com/johnsonphan95/fletnix/wiki/Sample-State)
 *  [Frontend Routes](https://github.com/johnsonphan95/fletnix/wiki/Frontend-Routes)
+*  [Backend Routes](https://github.com/johnsonphan95/fletnix/wiki/Backend-Routes)
+
 
 
