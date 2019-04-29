@@ -1,6 +1,6 @@
 # MVP List
 ## Hosting on Heroku
-* 
+* Host the project on Heroku
 ## User Auth
 * 2 days
 * Sign Up, Login, Logout
