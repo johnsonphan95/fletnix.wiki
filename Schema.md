@@ -11,16 +11,6 @@
 
 * `email` indexed on 
 
-## `profiles`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| username    | string    | not null, unique      |
-| user_id     | integer   | not null, unique, indexed, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-* `user_id` references to `users`
 
 ## `content`
 | column name | data type | details               |
@@ -62,3 +52,14 @@
 | type        | string    | not null, indexed  |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## `profiles` (Bonus - implement later)
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| username    | string    | not null, unique      |
+| user_id     | integer   | not null, unique, indexed, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `user_id` references to `users`
