@@ -49,7 +49,6 @@
 ## `movies_by_genre`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, indexed, primary key |
 | genre_id    | integer   | not null, indexed, foreign key |
 | movie_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null              |
