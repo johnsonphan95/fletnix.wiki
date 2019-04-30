@@ -87,7 +87,13 @@
                 movie_id: 3,
                 genre_id: 12
             }
-        }
-
+        },
+        ui: {
+            loading: true/false
+        },
+        errors: {
+            login: ["Incorrect username/password"]
+        },
+        session: { currentUserId: 2 }
     }
 }
