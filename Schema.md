@@ -18,10 +18,11 @@
 | title       | string    | not null, indexed     |
 | year        | integer   | not null              |
 | description | text      | not null              |
+| rating      | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `list`
+## `my_lists`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, indexed, primary key |
