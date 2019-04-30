@@ -40,13 +40,13 @@
         listMovies: {
             1: {
                 id: 1, 
-                list_id: 3, 
-                movie_id: 9
+                listId: 3, 
+                movieId: 9
             }, 
             12: {
                 id: 12, 
-                list_id: 5, 
-                movie_id: 19
+                listId: 5, 
+                movieId: 19
             }
         }
         genres: {
@@ -62,13 +62,13 @@
         moviesByGenre: {
             1: {
                 id: 1,
-                movie_id: 1,
-                genre_id: 34
+                movieId: 1,
+                genreId: 34
             }, 
             11: {
                 id: 11,
-                movie_id: 3,
-                genre_id: 12
+                movieId: 3,
+                genreId: 12
             }
         },
         ui: {
