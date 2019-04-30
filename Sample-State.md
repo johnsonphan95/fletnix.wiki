@@ -5,36 +5,36 @@
             1: {
                 id: 1, 
                 email: 'janedoe1442@aol.com'
-            }, 
-            22: {
-                id: 22, 
-                email: 'johndeere771@yahoo.com'
-            }, 
-            604: {
-                id: 604, 
-                email: 'johndeere771@yahoo.com'
             }
         },
         movies: {
             1: {
                 id: 1, 
                 title: 'Pineapple Express', 
-                description: '.....'
+                description: '.....', 
+                image_url: `.....`,
+                video_url: `.....`,
             }, 
             9: {
                 id: 9, 
                 title: 'Pulp Fiction', 
-                description: '.....'
+                description: '.....',
+                image_url: `.....`,
+                video_url: `.....`,
             }, 
             79: {
                 id: 79, 
                 title: 'Mulan', 
-                description: '.....'
+                description: '.....',
+                image_url: `.....`,
+                video_url: `.....`,
             }, 
             375: {
                 id: 375, 
                 title: 'Watchmen', 
-                description: '.....'
+                description: '.....',
+                image_url: `.....`,
+                video_url: `.....`,
             }
         },
         list: {
