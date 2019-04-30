@@ -37,23 +37,6 @@
                 video_url: `.....`,
             }
         },
-        list: {
-            1: {
-                id: 1, 
-                user_id: 7,  
-                content_id: 81, 
-            }, 
-            19: {
-                id: 19, 
-                user_id: 89, 
-                content_id: 355, 
-            }, 
-            620: {
-                id: 620, 
-                user_id: 153, 
-                content_id: 776, 
-            }
-        },
         listMovies: {
             1: {
                 id: 1, 
