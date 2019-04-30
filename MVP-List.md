@@ -18,8 +18,9 @@
 * 2 days
 * Users can search by title, genre
 ## MyList (CRUD)
-* Users have a list of movies
-* Users can add or remove movies from their list
+* Users have lists of movies
+* Users can add or remove lists
+* Users can add or remove movies from their lists
 ## Production Read Me
 
 
