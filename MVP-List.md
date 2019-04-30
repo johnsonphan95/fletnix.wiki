@@ -3,20 +3,23 @@
 * Host the project on Heroku
 ## User Auth
 * 2 days
-* Sign Up, Login, Logout
-* Demo
+* Users can Sign Up, Login, and Logout
+* Users cannot use certain features without login (editing list, browsing/watching movies)
+* Users can use a Demo login to access site
 ## Genres
 * 2 days
-* Movies listed by genre
+* Main page will have genres listed with movies 
+* Movies can belong to multiple genres
 ## Display Videos
 * 3-4 days
-* Make videos watchable
+* Users can watch movies
+* Display a trailer of one movie at the top of main page
 ## Search
 * 2 days
-* Search by title, genre
+* Users can search by title, genre
 ## MyList (CRUD)
 * Users have a list of movies
-* List can add or remove movies
+* Users can add or remove movies from their list
 ## Production Read Me
 
 
