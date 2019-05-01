@@ -23,6 +23,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `MovieItem`
 * /browse/my-list
   * `ListIndex`
+  * `ListItem`
+  * `MovieItem`
+* /browse/my-list/:id
+  * `ListItem`
   * `MovieItem`
 * /watch/:movieId
   * `MovieItem`
