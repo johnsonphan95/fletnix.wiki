@@ -15,10 +15,11 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, indexed, primary key |
-| title       | string    | not null, indexed     |
+| title       | string    | not null              |
 | year        | integer   | not null              |
 | description | text      | not null              |
-| rating      | integer   | not null, indexed     |
+| rating      | string    | not null              |
+| run_time    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
