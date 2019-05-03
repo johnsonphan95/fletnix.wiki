@@ -1,6 +1,6 @@
 Welcome to the fletnix wiki!
 
-Checkout a live demo here! => [this is netflix](https://netflix.com)
+Checkout a live demo here! => [Fletnix](https://fletnix.herokuapp.com/#/)
 
 *  [MVP List](https://github.com/johnsonphan95/fletnix/wiki/MVP-List)
 *  [Schema](https://github.com/johnsonphan95/fletnix/wiki/schema)
