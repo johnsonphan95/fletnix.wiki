@@ -56,11 +56,11 @@
         genres: {
             1: {
                 id: 1, 
-                type: "Drama"
+                genre: "Drama"
             },
             34: {
                 id: 34, 
-                type: "Comedy"
+                genre: "Comedy"
             }
         },
         moviesByGenre: {
