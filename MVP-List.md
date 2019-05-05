@@ -7,11 +7,11 @@
 * Users cannot use certain features without login (editing list, browsing/watching movies)
 * Users can use a Demo login to access site
 ## Genres
-* 2 days
+* 5 days
 * Main page will have genres listed with movies 
 * Movies can belong to multiple genres
 ## Display Videos
-* 3-4 days
+* 1-2 days
 * Users can watch movies
 * Display a trailer of one movie at the top of main page
 ## Search
