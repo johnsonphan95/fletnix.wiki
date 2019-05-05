@@ -18,7 +18,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `GenreIndex`
   * `GenreIndexItem`
   * `MovieItem`
-* /browse/movies/genre/:id
+* /browse/genre/:id
   * `GenreIndexItem`
   * `MovieItem`
 * /browse/my-list
