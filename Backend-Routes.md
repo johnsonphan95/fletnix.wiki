@@ -9,7 +9,6 @@
 * `DELETE` `/api/session` - log out
 ### movies
 * `GET` `/api/movies` - returns index of movies
-* `GET` `/api/movies/genre/:id` - returns list of movies of that genre
 ### watch-list
 * `GET` `/api/my-list` - returns all watchlists belonging to the user 
 * `GET` `/api/my-list/:id` - returns a watchlist of user
